@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3 uid="uid://dyuebii4owm85"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
+size = Vector2(50, 240)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7dm0k"]
+radius = 12.0
+
+[node name="Main" type="Node2D"]
+
+[node name="Left Paddle" type="CharacterBody2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="Left Paddle"]
+offset_left = 55.0
+offset_top = 229.0
+offset_right = 105.0
+offset_bottom = 469.0
+color = Color(0.65809435, 0.04252921, 0.17277634, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Left Paddle"]
+position = Vector2(80, 349)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="right paddle" type="CharacterBody2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="right paddle"]
+offset_left = 1059.0
+offset_top = 209.0
+offset_right = 1109.0
+offset_bottom = 449.0
+color = Color(0.13348001, 1.6364455e-06, 0.65007204, 1)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="right paddle"]
+position = Vector2(80, 349)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Ball" type="CharacterBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ball"]
+position = Vector2(552, 336)
+shape = SubResource("CircleShape2D_7dm0k")
